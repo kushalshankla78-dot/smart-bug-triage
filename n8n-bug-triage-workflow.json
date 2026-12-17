@@ -1,0 +1,60 @@
+{
+  "name": "Smart Bug Triage to Jira",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "bug-triage",
+        "options": {}
+      },
+      "id": "webhook-bug-triage",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300],
+      "webhookId": "bug-triage"
+    },
+    {
+      "parameters": {
+        "resource": "issue",
+        "operation": "create",
+        "project": {
+          "__rl": true,
+          "mode": "id",
+          "value": "KAN"
+        },
+        "issueType": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Task"
+        },
+        "summary": "={{ $json.body.summary }}",
+        "additionalFields": {
+          "description": "={{ $json.body.description }}"
+        }
+      },
+      "id": "jira-create-issue",
+      "name": "Jira Software",
+      "type": "n8n-nodes-base.jira",
+      "typeVersion": 1,
+      "position": [520, 300]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Jira Software",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

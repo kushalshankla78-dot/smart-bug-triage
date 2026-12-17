@@ -1,0 +1,84 @@
+bug_text,priority,category
+"App crashes immediately when clicking the login button on mobile",High,Frontend
+"Checkout page freezes and throws unhandled UI exception on submit",High,Frontend
+"Dashboard fails to load and shows blank white screen after update",High,Frontend
+"Sign up form submit button unresponsive on Chrome and Safari",High,Frontend
+"React router crashes with white screen on product details page",High,Frontend
+"Shopping cart page crashes when removing the last item",High,Frontend
+"Modal popup blocks entire screen and cannot be closed on mobile",High,Frontend
+"Payment gateway returns 500 internal server error during checkout",High,Backend
+"API server crashes with out of memory error on bulk CSV upload",High,Backend
+"Order confirmation webhook times out and drops customer orders",High,Backend
+"Authentication microservice crashes when generating JWT tokens",High,Backend
+"REST API returns 502 bad gateway for all user profile requests",High,Backend
+"Background worker crashes and stops processing payment queue",High,Backend
+"Server crashes with unhandled promise rejection on file upload",High,Backend
+"Database connection pool exhausted causing complete site outage",High,Database
+"Foreign key constraint fails and corrupts order records in Postgres",High,Database
+"Primary database replica out of sync causing missing transactions",High,Database
+"SQL deadlock occurs during concurrent inventory updates",High,Database
+"Database server runs out of disk space and rejects all writes",High,Database
+"Transaction rollback fails leaving partial payment rows in table",High,Database
+"SQL injection vulnerability found in user search query parameter",High,Security
+"Users can access other users profile data without authentication token",High,Security
+"Password reset link exposes raw user token in browser URL",High,Security
+"Cross site scripting XSS possible in comment input box",High,Security
+"Two factor authentication code verification fails for all users",High,Security
+"Admin API endpoint missing role authorization check",High,Security
+"Session cookie missing HttpOnly and Secure flags in production",High,Security
+"Mobile navigation menu overlaps with submit button on small screens",Medium,Frontend
+"Date picker shows wrong timezone offset in user settings form",Medium,Frontend
+"Profile image upload fails for PNG files larger than 2MB",Medium,Frontend
+"Pagination next button stays disabled on page 2 of search results",Medium,Frontend
+"Table sorting arrow icon does not update when clicking column header",Medium,Frontend
+"Dropdown filter resets selected value after page refresh",Medium,Frontend
+"Form validation error message appears in wrong position on tablet",Medium,Frontend
+"Search results take more than 8 seconds to load for large queries",Medium,Backend
+"CSV export endpoint skips rows containing special unicode characters",Medium,Backend
+"Email notification service sends duplicate welcome emails sometimes",Medium,Backend
+"Background worker retries failed jobs without exponential backoff",Medium,Backend
+"PDF invoice generator cuts off long customer address lines",Medium,Backend
+"API pagination returns duplicate items on page boundary",Medium,Backend
+"Webhook retry job sends payload twice when server is slow",Medium,Backend
+"Missing index on orders table slows down monthly report query",Medium,Database
+"Database migration script fails when column already has null values",Medium,Database
+"Backup job takes too long and locks analytics table during peak hours",Medium,Database
+"Query cache returns stale user count after deleting old records",Medium,Database
+"Database connection timeout during heavy reporting query",Medium,Database
+"Auto increment ID sequence out of sync after manual SQL import",Medium,Database
+"Slow SQL join on customer_id without composite index",Medium,Database
+"Session timeout does not redirect user back to login page properly",Medium,Security
+"Rate limiter allows slightly more requests than configured threshold",Medium,Security
+"CORS header missing on staging API endpoint for web client",Medium,Security
+"Password strength meter allows common dictionary words",Medium,Security
+"JWT refresh token remains valid for extra 5 minutes after logout",Medium,Security
+"Login brute force lockout counter resets too quickly",Medium,Security
+"OAuth callback state parameter not validated on mobile client",Medium,Security
+"Typo in footer copyright year says 2024 instead of 2026",Low,Frontend
+"Dark mode toggle icon looks slightly misaligned in header bar",Low,Frontend
+"Login page placeholder text has extra space before colon",Low,Frontend
+"Tooltip text on help icon is slightly cut off on hover",Low,Frontend
+"Remember me checkbox label has inconsistent font weight",Low,Frontend
+"Button hover color is slightly lighter than design system spec",Low,Frontend
+"Footer social media icon padding is uneven by 2 pixels",Low,Frontend
+"Health check endpoint logs unnecessary debug info on every ping",Low,Backend
+"API documentation page missing example response for status 204",Low,Backend
+"Server startup banner shows old version number in terminal logs",Low,Backend
+"Swagger UI tag ordering is not alphabetical for admin routes",Low,Backend
+"Log rotation keeps 14 days instead of 7 days in dev environment",Low,Backend
+"Debug print statement left in test email helper function",Low,Backend
+"API version header string has trailing whitespace",Low,Backend
+"Unused temporary table left in staging database schema",Low,Database
+"Database seed script prints verbose SQL statements to console",Low,Database
+"Audit log table column width is wider than needed for status code",Low,Database
+"Staging database table comment has minor spelling typo",Low,Database
+"Old archived backup table can be cleaned up in dev schema",Low,Database
+"Database migration filename uses inconsistent date format",Low,Database
+"Seed script inserts sample user with outdated company name",Low,Database
+"Minor spelling mistake in privacy policy link on signup page",Low,Security
+"Security headers test script prints extra warning in dev mode",Low,Security
+"Password hint tooltip text could be clearer for new users",Low,Security
+"Cookie consent banner link text has minor capitalization typo",Low,Security
+"Admin audit export filename missing UTC timezone suffix",Low,Security
+"Security docs README references old TLS 1.2 example config",Low,Security
+"CSP report-only log includes noisy browser extension URLs",Low,Security
